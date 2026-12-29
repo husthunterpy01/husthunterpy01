@@ -5,7 +5,7 @@
 <div align="center">
 
 <!-- Animated typing effect -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=My+name+is+Martin+Dang;AI+Platform+Engineer;Distributed+Systems+%7C+MLOps+%7C+LLM+Infrastructure;Building+reliable+systems+for+ML+at+scale" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=940&lines=My+name+is+Martin+Dang;AI+Platform+Engineer;Distributed+Systems+%7C+MLOps+%7C+LLM+Infrastructure;Building+reliable+systems+for+ML+at+scale" alt="Typing SVG" /></a>
 
 <p align="center">
   <img src="./assets/code-editor.svg" width="80%" alt="Animated code editor typing a short Python profile"/>
